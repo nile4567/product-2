@@ -1,0 +1,6 @@
+{
+  "name": "Northbridge Student Intake",
+  "description": "Mobile-friendly student advising intake portal with staff triage console and automated email and SMS appointment notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
